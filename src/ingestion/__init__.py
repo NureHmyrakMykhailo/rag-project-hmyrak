@@ -1,1 +1,1 @@
-"""Data ingestion, cleaning, and chunking pipeline (planned for Lab 2)."""
+"""Data ingestion, cleaning, and chunking pipeline (Lab 2)."""
