@@ -1,0 +1,28 @@
+project:
+  name: "arxiv-ml-rag-assistant"
+  version: "0.1.0-lab1"
+
+dataset:
+  source: "arXiv Bulk Data / Hugging Face Hub"
+  category: "cs.LG"
+  license: "CC0-1.0"
+  year_range: [2024, 2025]
+  max_documents: 5000
+
+chunking:
+  chunk_size_tokens: 350
+  chunk_overlap_ratio: 0.15
+
+embeddings:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  device: "cpu"
+
+vector_store:
+  provider: "chromadb"
+  persist_directory: "data/chroma_db"
+  collection_name: "arxiv_cs_lg"
+
+generation:
+  provider: "ollama"
+  model_name: "llama3.2:3b"
+  top_k_context: 5
